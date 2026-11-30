@@ -1,0 +1,12 @@
+{
+  "tools": {
+    "githubIssues": true,
+    "notionDocs": true,
+    "mongoQuery": true
+  },
+  "mongo": {
+    "allowedCollections": ["tickets", "accounts"],
+    "maxLimit": 50,
+    "deniedOperators": ["$where", "$function", "$accumulator"]
+  }
+}
