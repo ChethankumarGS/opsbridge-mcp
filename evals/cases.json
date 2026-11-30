@@ -1,0 +1,2471 @@
+[
+ {
+  "id": "gh-01",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {},
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-02",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "state": "closed"
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-03",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 2
+  },
+  "args": {
+   "state": "all"
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-04",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "issues": [
+     {
+      "number": 101
+     }
+    ]
+   }
+  },
+  "args": {
+   "labels": [
+    "bug"
+   ]
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-05",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 0
+  },
+  "args": {
+   "labels": [
+    "documentation"
+   ]
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-06",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "labels": [
+    "bug",
+    "auth"
+   ]
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-07",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 0
+  },
+  "args": {
+   "labels": [
+    "nonexistent"
+   ]
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-08",
+  "tool": "github_list_issues",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "state": "all",
+   "limit": 1
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-09",
+  "tool": "github_get_issue",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "issue": {
+     "title": "Login fails with SSO"
+    }
+   }
+  },
+  "args": {
+   "number": 101
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-10",
+  "tool": "github_get_issue",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "issue": {
+     "state": "closed"
+    }
+   }
+  },
+  "args": {
+   "number": 102
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-11",
+  "tool": "github_get_issue",
+  "expect": {
+   "errorCode": "ISSUE_NOT_FOUND",
+   "hintIncludes": "github_list_issues"
+  },
+  "args": {
+   "number": 999
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-12",
+  "tool": "github_list_issues",
+  "expect": {
+   "errorCode": "GITHUB_API_ERROR",
+   "hintIncludes": "GITHUB_TOKEN"
+  },
+  "args": {},
+  "mock": {
+   "github": {
+    "error": {
+     "code": "GITHUB_API_ERROR",
+     "message": "GitHub API returned 401.",
+     "hint": "Check that GITHUB_TOKEN is valid and has Issues read access."
+    }
+   }
+  }
+ },
+ {
+  "id": "gh-13",
+  "tool": "github_get_issue",
+  "expect": {
+   "errorCode": "INVALID_ARGS",
+   "hintIncludes": "number"
+  },
+  "args": {
+   "number": 0
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-14",
+  "tool": "github_get_issue",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "number": -3
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-15",
+  "tool": "github_get_issue",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "number": "abc"
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-16",
+  "tool": "github_list_issues",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "state": "pending"
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-17",
+  "tool": "github_list_issues",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "labels": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-18",
+  "tool": "github_list_issues",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "limit": 0
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-19",
+  "tool": "github_list_issues",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "limit": 101
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "gh-20",
+  "tool": "github_get_issue",
+  "expect": {
+   "ok": true,
+   "textIncludes": "\"bug\""
+  },
+  "args": {
+   "number": 101
+  },
+  "mock": {
+   "github": {
+    "issues": [
+     {
+      "number": 101,
+      "title": "Login fails with SSO",
+      "state": "open",
+      "labels": [
+       "bug",
+       "auth"
+      ],
+      "url": "https://github.com/x/y/issues/101"
+     },
+     {
+      "number": 102,
+      "title": "Improve onboarding docs",
+      "state": "closed",
+      "labels": [
+       "documentation"
+      ],
+      "url": "https://github.com/x/y/issues/102"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "no-01",
+  "tool": "notion_search",
+  "expect": {
+   "ok": true,
+   "resultLength": 2
+  },
+  "args": {
+   "query": "runbook"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-02",
+  "tool": "notion_search",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "query": ""
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-03",
+  "tool": "notion_search",
+  "expect": {
+   "ok": true,
+   "textIncludes": "Incident Runbook"
+  },
+  "args": {
+   "query": "runbook"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-04",
+  "tool": "notion_search",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "query": "x",
+   "limit": 26
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-05",
+  "tool": "notion_search",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "query": "x",
+   "limit": 0
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-06",
+  "tool": "notion_search",
+  "expect": {
+   "ok": true,
+   "textIncludes": "Q3 Plan"
+  },
+  "args": {
+   "query": "plan"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-07",
+  "tool": "notion_get_page",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "page": {
+     "title": "Incident Runbook"
+    }
+   }
+  },
+  "args": {
+   "page_id": "12345678-1234-1234-1234-123456789012"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-08",
+  "tool": "notion_get_page",
+  "expect": {
+   "ok": true,
+   "textIncludes": "# Incident Runbook"
+  },
+  "args": {
+   "page_id": "12345678-1234-1234-1234-123456789012"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-09",
+  "tool": "notion_get_page",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "page_id": "not-a-uuid"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-10",
+  "tool": "notion_get_page",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "page": {
+     "title": "Incident Runbook"
+    }
+   }
+  },
+  "args": {
+   "page_id": "12345678123412341234123456789012"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-11",
+  "tool": "notion_get_page",
+  "expect": {
+   "errorCode": "PAGE_NOT_FOUND",
+   "hintIncludes": "shared"
+  },
+  "args": {
+   "page_id": "99999999-9999-9999-9999-999999999999"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-12",
+  "tool": "notion_search",
+  "expect": {
+   "errorCode": "NOTION_API_ERROR",
+   "hintIncludes": "NOTION_TOKEN"
+  },
+  "args": {
+   "query": "x"
+  },
+  "mock": {
+   "notion": {
+    "error": {
+     "code": "NOTION_API_ERROR",
+     "message": "Notion API returned 401.",
+     "hint": "Check that NOTION_TOKEN is valid."
+    }
+   }
+  }
+ },
+ {
+  "id": "no-13",
+  "tool": "notion_get_page",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "page_id": "1234"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-14",
+  "tool": "notion_search",
+  "expect": {
+   "ok": true,
+   "resultLength": 0
+  },
+  "args": {
+   "query": "x"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": []
+   }
+  }
+ },
+ {
+  "id": "no-15",
+  "tool": "notion_search",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "query": "x",
+   "limit": 1
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-16",
+  "tool": "notion_search",
+  "expect": {
+   "ok": true,
+   "resultLength": 2
+  },
+  "args": {
+   "query": "x",
+   "limit": 25
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-17",
+  "tool": "notion_get_page",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "page": {
+     "title": "Q3 Plan"
+    }
+   }
+  },
+  "args": {
+   "page_id": "87654321-4321-4321-4321-210987654321"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-18",
+  "tool": "notion_get_page",
+  "expect": {
+   "ok": true,
+   "textIncludes": "Kickoff"
+  },
+  "args": {
+   "page_id": "87654321-4321-4321-4321-210987654321"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-19",
+  "tool": "notion_search",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "query": 123
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "no-20",
+  "tool": "notion_get_page",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "page": {
+     "title": "Incident Runbook"
+    }
+   }
+  },
+  "args": {
+   "page_id": "12345678123412341234123456789012"
+  },
+  "mock": {
+   "notion": {
+    "searchResults": [
+     {
+      "id": "12345678-1234-1234-1234-123456789012",
+      "title": "Incident Runbook",
+      "url": "https://notion.so/x1",
+      "lastEdited": "2026-01-01"
+     },
+     {
+      "id": "87654321-4321-4321-4321-210987654321",
+      "title": "Q3 Plan",
+      "url": "https://notion.so/x2",
+      "lastEdited": "2026-01-02"
+     }
+    ],
+    "pages": {
+     "12345678-1234-1234-1234-123456789012": {
+      "title": "Incident Runbook",
+      "markdown": "# Incident Runbook\n- Step 1"
+     },
+     "87654321-4321-4321-4321-210987654321": {
+      "title": "Q3 Plan",
+      "markdown": "- Kickoff\n- Review"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "mo-01",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 2
+  },
+  "args": {
+   "collection": "tickets"
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-02",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "status": "open"
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-03",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "priority": "high"
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-04",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "accounts"
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-05",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "PERMISSION_DENIED",
+   "hintIncludes": "tickets"
+  },
+  "args": {
+   "collection": "secrets"
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-06",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "UNSAFE_FILTER",
+   "hintIncludes": "$where"
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "$where": "this.x"
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-07",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "UNSAFE_FILTER"
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "status": {
+     "$where": "x"
+    }
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-08",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "UNSAFE_FILTER",
+   "hintIncludes": "$function"
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "name": {
+     "$function": "x"
+    }
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-09",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultContains": {
+    "limitApplied": 50
+   }
+  },
+  "args": {
+   "collection": "tickets",
+   "limit": 100
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-10",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "collection": "tickets",
+   "limit": 0
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-11",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "collection": "tickets",
+   "limit": -5
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-12",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": "bad"
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-13",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "INVALID_ARGS"
+  },
+  "args": {},
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-14",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "PERMISSION_DENIED",
+   "hintIncludes": "opsbridge.config.json"
+  },
+  "args": {
+   "collection": "tickets"
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": []
+   }
+  }
+ },
+ {
+  "id": "mo-15",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "accounts",
+   "filter": {
+    "plan": "pro"
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-16",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "priority": "low"
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-17",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "tickets",
+   "limit": 1
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-18",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "UPSTREAM_FAILURE",
+   "hintIncludes": "MONGODB_URI"
+  },
+  "args": {
+   "collection": "tickets"
+  },
+  "mock": {
+   "mongo": {
+    "error": {
+     "code": "UPSTREAM_FAILURE",
+     "message": "connection refused",
+     "hint": "Check that MONGODB_URI is reachable and the user is read-only, then retry."
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-19",
+  "tool": "mongo_find",
+  "expect": {
+   "ok": true,
+   "resultLength": 1
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "status": {
+     "$ne": "closed"
+    }
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ },
+ {
+  "id": "mo-20",
+  "tool": "mongo_find",
+  "expect": {
+   "errorCode": "UNSAFE_FILTER"
+  },
+  "args": {
+   "collection": "tickets",
+   "filter": {
+    "a": {
+     "b": {
+      "$where": 1
+     }
+    }
+   }
+  },
+  "mock": {
+   "mongo": {
+    "collections": {
+     "tickets": [
+      {
+       "_id": 1,
+       "priority": "high",
+       "status": "open"
+      },
+      {
+       "_id": 2,
+       "priority": "low",
+       "status": "closed"
+      }
+     ],
+     "accounts": [
+      {
+       "_id": 10,
+       "plan": "pro"
+      }
+     ]
+    }
+   }
+  },
+  "configOverride": {
+   "mongo": {
+    "allowedCollections": [
+     "tickets",
+     "accounts"
+    ],
+    "maxLimit": 50,
+    "deniedOperators": [
+     "$where",
+     "$function",
+     "$accumulator"
+    ]
+   }
+  }
+ }
+]
