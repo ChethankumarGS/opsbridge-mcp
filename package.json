@@ -1,0 +1,24 @@
+{
+  "name": "opsbridge-mcp",
+  "version": "0.1.0",
+  "description": "Scoped MCP server bridging Claude to GitHub issues, Notion docs, and MongoDB queries, with a 60-case eval suite.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "opsbridge-mcp": "dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').cpSync('evals/cases.json','dist/evals/cases.json')\"",
+    "start": "node dist/src/index.js",
+    "eval": "npm run build && node dist/evals/runner.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "mongodb": "^6.8.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
+  }
+}
